@@ -1,0 +1,4 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M0 0h800v250c-80 60-200 100-350 80S120 240 0 300V0z" fill="#FAD7B5" opacity="0.3"/>
+  <path d="M0 0h800v180c-100 50-250 90-400 60S80 180 0 230V0z" fill="#F4A261" opacity="0.08"/>
+</svg>

@@ -1,0 +1,27 @@
+<!-- Placeholder: Replace with a Storyset/unDraw desk or workspace illustration -->
+<!-- Recommended: "Office desk" or "Workspace" from storyset.com in warm palette -->
+<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- Desk surface -->
+  <rect x="20" y="120" width="360" height="16" rx="4" fill="#D99152"/>
+  <!-- Desk legs -->
+  <rect x="40" y="136" width="12" height="110" rx="2" fill="#6B4F3A"/>
+  <rect x="348" y="136" width="12" height="110" rx="2" fill="#6B4F3A"/>
+  <!-- Monitor -->
+  <rect x="140" y="30" width="120" height="80" rx="8" fill="#2F2A26"/>
+  <rect x="148" y="38" width="104" height="64" rx="4" fill="#BFD7EA" opacity="0.3"/>
+  <rect x="185" y="110" width="30" height="12" rx="2" fill="#2F2A26"/>
+  <rect x="170" y="118" width="60" height="6" rx="2" fill="#2F2A26" opacity="0.7"/>
+  <!-- Keyboard -->
+  <rect x="155" y="128" width="90" height="6" rx="2" fill="#2F2A26" opacity="0.4"/>
+  <!-- Coffee mug -->
+  <rect x="300" y="100" width="22" height="24" rx="4" fill="#F4A261"/>
+  <path d="M322 107 Q332 107 332 115 Q332 123 322 123" stroke="#F4A261" stroke-width="3" fill="none"/>
+  <!-- Coffee -->
+  <ellipse cx="311" cy="104" rx="9" ry="3" fill="#6B4F3A" opacity="0.5"/>
+  <!-- Paper stack -->
+  <rect x="55" y="105" width="50" height="5" rx="1" fill="white" opacity="0.7"/>
+  <rect x="57" y="100" width="50" height="5" rx="1" fill="white" opacity="0.8"/>
+  <rect x="54" y="95" width="50" height="5" rx="1" fill="white" opacity="0.9"/>
+  <!-- Pencil -->
+  <rect x="58" y="125" width="40" height="4" rx="1" fill="#F4A261" transform="rotate(-5 58 125)"/>
+</svg>

@@ -1,0 +1,17 @@
+<!-- Replace with Storyset "Furniture" or "Chair" illustration -->
+<svg viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- Chair cushion -->
+  <ellipse cx="60" cy="55" rx="50" ry="30" fill="#FAD7B5" opacity="0.7"/>
+  <ellipse cx="60" cy="52" rx="45" ry="25" fill="#FBE8D3" opacity="0.6"/>
+  <!-- Back rest -->
+  <path d="M20 50 Q15 20 35 10 Q60 0 85 10 Q105 20 100 50" fill="#FAD7B5" opacity="0.6"/>
+  <path d="M25 48 Q22 22 38 14 Q60 5 82 14 Q98 22 95 48" fill="#FBE8D3" opacity="0.5"/>
+  <!-- Legs -->
+  <rect x="25" y="80" width="6" height="25" rx="2" fill="#6B4F3A" opacity="0.4"/>
+  <rect x="89" y="80" width="6" height="25" rx="2" fill="#6B4F3A" opacity="0.4"/>
+  <!-- Armrests -->
+  <ellipse cx="18" cy="50" rx="8" ry="12" fill="#FAD7B5" opacity="0.5"/>
+  <ellipse cx="102" cy="50" rx="8" ry="12" fill="#FAD7B5" opacity="0.5"/>
+  <!-- Cushion pillow -->
+  <ellipse cx="55" cy="38" rx="18" ry="12" fill="#F4A261" opacity="0.2" transform="rotate(-8 55 38)"/>
+</svg>

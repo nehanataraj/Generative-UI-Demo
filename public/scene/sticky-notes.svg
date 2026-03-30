@@ -1,0 +1,14 @@
+<!-- Placeholder: Replace with a Storyset sticky notes or bulletin board -->
+<svg viewBox="0 0 140 120" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect x="5" y="10" width="50" height="50" rx="3" fill="#FAD7B5" transform="rotate(-3 5 10)"/>
+  <rect x="45" y="5" width="50" height="50" rx="3" fill="#CFE8CF" transform="rotate(2 45 5)"/>
+  <rect x="85" y="15" width="50" height="50" rx="3" fill="#BFD7EA" transform="rotate(-1 85 15)"/>
+  <rect x="25" y="55" width="50" height="50" rx="3" fill="#FBE8D3" transform="rotate(1 25 55)"/>
+  <rect x="70" y="60" width="50" height="50" rx="3" fill="#EAF5EA" transform="rotate(-2 70 60)"/>
+  <!-- Pin dots -->
+  <circle cx="30" cy="15" r="3" fill="#F4A261"/>
+  <circle cx="70" cy="10" r="3" fill="#6B4F3A" opacity="0.5"/>
+  <circle cx="110" cy="20" r="3" fill="#F4A261"/>
+  <circle cx="50" cy="60" r="3" fill="#6B4F3A" opacity="0.5"/>
+  <circle cx="95" cy="65" r="3" fill="#F4A261"/>
+</svg>

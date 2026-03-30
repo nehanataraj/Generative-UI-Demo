@@ -1,0 +1,25 @@
+<!-- Replace with Storyset "Cat" character illustration -->
+<svg viewBox="0 0 80 100" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- Body -->
+  <ellipse cx="40" cy="70" rx="25" ry="25" fill="#FAD7B5" opacity="0.8"/>
+  <!-- Head -->
+  <circle cx="40" cy="38" r="22" fill="#FAD7B5"/>
+  <!-- Ears -->
+  <polygon points="22,24 16,4 34,18" fill="#FAD7B5"/>
+  <polygon points="24,22 20,8 32,17" fill="#FBE8D3"/>
+  <polygon points="58,24 64,4 46,18" fill="#FAD7B5"/>
+  <polygon points="56,22 60,8 48,17" fill="#FBE8D3"/>
+  <!-- Eyes -->
+  <ellipse cx="32" cy="36" rx="4" ry="4.5" fill="#2F2A26"/>
+  <ellipse cx="48" cy="36" rx="4" ry="4.5" fill="#2F2A26"/>
+  <ellipse cx="33" cy="34.5" rx="1.5" ry="2" fill="white"/>
+  <ellipse cx="49" cy="34.5" rx="1.5" ry="2" fill="white"/>
+  <!-- Nose -->
+  <polygon points="40,42 37,46 43,46" fill="#D99152"/>
+  <!-- Mouth -->
+  <path d="M37 46 Q40 50 43 46" stroke="#6B4F3A" stroke-width="1" fill="none"/>
+  <!-- Belly -->
+  <ellipse cx="40" cy="74" rx="15" ry="16" fill="#FFF8EF" opacity="0.5"/>
+  <!-- Tail -->
+  <path d="M62 75 Q78 60 72 45" stroke="#FAD7B5" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>

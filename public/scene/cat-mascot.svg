@@ -1,0 +1,33 @@
+<!-- Placeholder: Replace with a Storyset or custom cat mascot illustration -->
+<!-- Recommended: storyset.com "Cat" or "Pet" illustrations in warm/orange palette -->
+<!-- Ideal size: 300x400px, transparent background -->
+<svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- Body -->
+  <ellipse cx="100" cy="180" rx="60" ry="70" fill="#F4A261" opacity="0.9"/>
+  <!-- Head -->
+  <circle cx="100" cy="100" r="50" fill="#F4A261"/>
+  <!-- Left ear -->
+  <polygon points="60,65 50,20 85,55" fill="#F4A261"/>
+  <polygon points="65,60 57,30 82,52" fill="#FAD7B5"/>
+  <!-- Right ear -->
+  <polygon points="140,65 150,20 115,55" fill="#F4A261"/>
+  <polygon points="135,60 143,30 118,52" fill="#FAD7B5"/>
+  <!-- Eyes -->
+  <ellipse cx="82" cy="95" rx="8" ry="9" fill="#2F2A26"/>
+  <ellipse cx="118" cy="95" rx="8" ry="9" fill="#2F2A26"/>
+  <ellipse cx="84" cy="92" rx="3" ry="3.5" fill="white"/>
+  <ellipse cx="120" cy="92" rx="3" ry="3.5" fill="white"/>
+  <!-- Nose -->
+  <polygon points="100,108 95,115 105,115" fill="#D99152"/>
+  <!-- Mouth -->
+  <path d="M95 115 Q100 122 105 115" stroke="#6B4F3A" stroke-width="1.5" fill="none"/>
+  <!-- Whiskers -->
+  <line x1="55" y1="105" x2="82" y2="108" stroke="#6B4F3A" stroke-width="1" opacity="0.5"/>
+  <line x1="55" y1="115" x2="82" y2="112" stroke="#6B4F3A" stroke-width="1" opacity="0.5"/>
+  <line x1="145" y1="105" x2="118" y2="108" stroke="#6B4F3A" stroke-width="1" opacity="0.5"/>
+  <line x1="145" y1="115" x2="118" y2="112" stroke="#6B4F3A" stroke-width="1" opacity="0.5"/>
+  <!-- Belly -->
+  <ellipse cx="100" cy="190" rx="35" ry="40" fill="#FFF8EF" opacity="0.6"/>
+  <!-- Tail -->
+  <path d="M155 200 Q180 170 170 140 Q165 125 175 115" stroke="#F4A261" stroke-width="12" stroke-linecap="round" fill="none"/>
+</svg>
